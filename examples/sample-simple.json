@@ -1,0 +1,16 @@
+{
+  "start": "intro",
+  "nodes": [
+    { "id": "intro", "name": "开场" },
+    { "id": "fork", "name": "岔路" },
+    { "id": "good", "name": "好结局", "ending": true },
+    { "id": "bad", "name": "坏结局", "ending": true },
+    { "id": "orphan", "name": "孤立节点" }
+  ],
+  "edges": [
+    { "from": "intro", "to": "fork", "label": "继续" },
+    { "from": "fork", "to": "good", "label": "敲门" },
+    { "from": "fork", "to": "bad", "label": "离开" },
+    { "from": "fork", "to": "missing_room", "label": "误入" }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "format": "storycut-prototype/1",
+  "id": "demo_cafe",
+  "name": "示例影游 · 街角咖啡馆",
+  "revision": 1,
+  "savedAt": "2026-12-09T00:00:00.000Z",
+  "entry": "scn_door",
+  "assets": [],
+  "variables": [],
+  "scenes": [
+    {
+      "id": "scn_door",
+      "name": "门口",
+      "art": "media",
+      "videos": [],
+      "subtitles": [],
+      "audios": [],
+      "choices": [
+        {
+          "id": "ch_door",
+          "atMs": 1000,
+          "prompt": "要进去吗？",
+          "branches": [
+            {
+              "id": "br_enter",
+              "text": "推门进去",
+              "target": "scn_counter",
+              "condition": null,
+              "actions": []
+            },
+            {
+              "id": "br_leave",
+              "text": "转身离开",
+              "target": "scn_end_leave",
+              "condition": null,
+              "actions": []
+            }
+          ]
+        }
+      ],
+      "completion": { "type": "jump", "target": "scn_counter" }
+    },
+    {
+      "id": "scn_counter",
+      "name": "吧台",
+      "art": "media",
+      "videos": [],
+      "subtitles": [],
+      "audios": [],
+      "choices": [
+        {
+          "id": "ch_order",
+          "atMs": 800,
+          "prompt": "点什么？",
+          "branches": [
+            {
+              "id": "br_coffee",
+              "text": "热咖啡",
+              "target": "scn_end_warm",
+              "condition": null,
+              "actions": []
+            },
+            {
+              "id": "br_ghost",
+              "text": "幽灵特调",
+              "target": "scn_nowhere",
+              "condition": null,
+              "actions": []
+            }
+          ]
+        }
+      ],
+      "completion": { "type": "ending", "text": "不该走到这里" }
+    },
+    {
+      "id": "scn_end_leave",
+      "name": "离开",
+      "art": "media",
+      "videos": [],
+      "subtitles": [],
+      "audios": [],
+      "choices": [],
+      "completion": { "type": "ending", "text": "你没有进去。" }
+    },
+    {
+      "id": "scn_end_warm",
+      "name": "温暖结局",
+      "art": "media",
+      "videos": [],
+      "subtitles": [],
+      "audios": [],
+      "choices": [],
+      "completion": { "type": "ending", "text": "一杯热咖啡。" }
+    },
+    {
+      "id": "scn_attic",
+      "name": "阁楼（不可达）",
+      "art": "media",
+      "videos": [],
+      "subtitles": [],
+      "audios": [],
+      "choices": [],
+      "completion": { "type": "ending", "text": "没人到过这里。" }
+    }
+  ]
+}
